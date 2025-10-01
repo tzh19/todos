@@ -21,3 +21,6 @@ A simple Laravel & Tailwind CSS application to manage todos. Users can add, edit
 Open your browser and visit http://localhost:8000
 - Add, edit, or delete todos
 - Select date and time for each todo
+
+## Screencast
+https://drive.google.com/file/d/1p_e2YpF3E8PMdntd0H2cpwL0qJDwzp6o/view?usp=sharing
